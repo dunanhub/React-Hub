@@ -11,7 +11,7 @@
 > Используйте ссылки ниже, чтобы сразу перейти к нужной ветке.
 
 ### 📚 Лабораторные работы
-- 🔹 **Lab 2** → [`lab_2` ветка](../../tree/lab_2)
+-   **Lab 2** → [`lab_2` ветка](../../tree/lab_2)
 
 (список будет дополняться)
 
@@ -23,12 +23,9 @@
 graph TD
     A[React-Hub main] --> B[lab_2 branch]
     A --> C[lab_3 branch]
-    A --> D[pet-projects]
+    A --> D[lab_4 branch]
     
-    B --> B1[React components]
-    B --> B2[Hooks]
-    B --> B3[UI / Layout]
-
-    C --> C1[Next.js]
-    C --> C2[API integration]
+    B --> B1[task_1]
+    B --> B2[task_2]
+    B --> B3[task_3]
 ```
